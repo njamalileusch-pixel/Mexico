@@ -1,0 +1,19 @@
+Lugares de México – interaktive Übungsseite mit Hörtexten
+=========================================================
+
+STARTEN
+1. Den ganzen Ordner „Lugares_de_Mexico“ auf dem Rechner speichern (ZIP entpacken).
+2. Die Datei index.html doppelklicken. Sie öffnet sich im Browser (Safari, Chrome, Firefox, Edge).
+Wichtig: Der Ordner „audio“ muss neben index.html liegen bleiben, sonst gibt es keinen Ton.
+
+INHALT
+- index.html: die Übungsseite (Texte, Bilder, Übungen, Player)
+- audio/: 105 MP3-Dateien (192 kbit/s, 44,1 kHz, auf -16 LUFS normalisiert)
+    <ort>.mp3       = Lesetext des Ortes
+    <ort>-w1..w6.mp3 = die sechs Sätze im Wetterkasten
+- Sprechskript_Lugares_de_Mexico.txt: alle vorgelesenen Texte
+
+HINWEISE
+- Die Schrift wird aus dem Internet geladen; ohne Internet erscheint eine Ersatzschrift, sonst funktioniert alles offline.
+- Der Lernfortschritt wird nur im jeweiligen Browser gespeichert.
+- Stimme: KI-Stimme „Dora“ (Kokoro, Open Source, Apache-2.0-Lizenz), Aussprache lateinamerikanisches Spanisch.

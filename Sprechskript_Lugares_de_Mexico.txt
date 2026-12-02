@@ -1,0 +1,335 @@
+SPRECHSKRIPT – Lugares de México (es-MX)
+Je Abschnitt eine MP3-Datei erzeugen und GENAU unter dem angegebenen Dateinamen speichern.
+Text unverändert übernehmen. Generieren mit normaler Geschwindigkeit (1,0) – das Tempo regelt die Webseite.
+
+Umfang insgesamt: ca. 17.220 Zeichen in 30 Dateien.
+
+==================================================
+1. Ciudad de México
+--------------------------------------------------
+DATEI: cdmx.mp3
+
+Ciudad de México.
+
+La Ciudad de México es la capital de México y una de las ciudades más grandes del mundo: allí viven casi 9 millones de personas, con los alrededores más de 20 millones. Está en el centro del país, en un valle a 2 240 metros, rodeada de montañas y volcanes.
+
+El corazón de la ciudad es el Zócalo, una plaza enorme. Allí están la Catedral y el Palacio Nacional. Desde la Torre Latinoamericana se puede ver toda la ciudad. En el Museo Nacional de Antropología hay objetos de los aztecas y de los mayas. En Xochimilco se puede pasear en trajinera, un barco de colores, por los canales. El metro es muy barato: solo cuesta 5 pesos.
+
+El clima es templado: de día hace entre 15 y 25 °C, pero por la mañana y por la noche hace fresco. De junio a septiembre llueve casi todas las tardes.
+
+DATEI: cdmx-tiempo.mp3
+
+Si hace sol, vamos a ir a Xochimilco y vamos a pasear en trajinera.
+Con 24 grados y el cielo despejado, la vista desde la Torre Latinoamericana es fantástica.
+Por la mañana hace fresco, por eso necesitamos una chaqueta.
+Cuando llueve por la tarde, es mejor visitar el Museo de Antropología.
+Si está nublado, podemos pasear por el Zócalo y entrar en la Catedral.
+Si hace frío por la noche, tomamos un chocolate caliente en un restaurante.
+
+==================================================
+2. Teotihuacán
+--------------------------------------------------
+DATEI: teotihuacan.mp3
+
+Teotihuacán.
+
+Teotihuacán es una ciudad antigua con pirámides enormes. Está a 50 kilómetros al noreste de la Ciudad de México: en autobús se tarda una hora. Hace unos 1 500 años vivían allí unas 100 000 personas. Más tarde, los aztecas encontraron la ciudad vacía y le dieron el nombre «la ciudad de los dioses».
+
+La calle principal se llama Calzada de los Muertos y tiene 2 kilómetros. A un lado está la Pirámide del Sol, de 65 metros, una de las más grandes del mundo. Al final de la calle está la Pirámide de la Luna. También se puede hacer un viaje en globo aerostático al amanecer y ver las pirámides desde arriba.
+
+El paisaje es un valle seco con mucho espacio y casi sin sombra. De día hace sol y calor, entre 20 y 28 °C, pero por la mañana hace fresco. De junio a septiembre puede llover por la tarde.
+
+DATEI: teotihuacan-tiempo.mp3
+
+Si hace sol, vamos a caminar por la Calzada de los Muertos.
+Por la mañana hace fresco y está despejado: es el mejor momento para el viaje en globo.
+Con 28 grados es mejor llevar gorra, crema solar y mucha agua.
+Si hace mucho viento, el globo no puede volar.
+Cuando hay tormenta por la tarde, es mejor volver a la Ciudad de México.
+Si está nublado, no hace tanto calor y podemos caminar más.
+
+==================================================
+3. Cancún
+--------------------------------------------------
+DATEI: cancun.mp3
+
+Cancún.
+
+Cancún es la ciudad de playa más famosa de México. Está en el este del país, en la península de Yucatán, junto al mar Caribe. Tiene un aeropuerto internacional y en la Zona Hotelera hay muchos hoteles grandes. Las playas son de arena blanca y el agua es turquesa.
+
+Delante de la costa hay un arrecife de coral con peces de colores. Por eso se puede bucear o hacer esnórquel. También hay un museo bajo el agua con estatuas. En barco se tarda unos 20 minutos a Isla Mujeres, una isla pequeña y tranquila: allí se puede alquilar un carrito de golf y nadar en playas muy bonitas. En el Mercado 28 se puede comprar artesanía.
+
+Hace calor todo el año, entre 27 y 33 °C, y hay mucha humedad. De junio a noviembre llueve más y a veces hay huracanes.
+
+DATEI: cancun-tiempo.mp3
+
+Si hace sol, vamos a tomar el sol y nadar en la playa.
+Con 30 grados y el mar tranquilo, es el día perfecto para bucear.
+Cuando está despejado, vamos en barco a Isla Mujeres.
+Si llueve, vamos al Mercado 28 a comprar recuerdos.
+Si está nublado, podemos nadar en un cenote.
+Cuando hay un huracán, no se puede salir del hotel.
+
+==================================================
+4. Tulum
+--------------------------------------------------
+DATEI: tulum.mp3
+
+Tulum.
+
+Tulum es una ciudad maya antigua. Está a unos 130 kilómetros al sur de Cancún, también en el mar Caribe: en autobús se tarda unas dos horas. Lo especial de Tulum es que las ruinas están sobre un acantilado, directamente encima del mar. Es una de las pocas ciudades mayas en la costa. Abajo hay una playa pequeña de arena blanca y agua turquesa.
+
+Hace unos 700 años, Tulum era un puerto importante para el comercio. Hoy se puede ver el templo «El Castillo», encima del acantilado, y las murallas que protegían la ciudad. Cerca hay muchos cenotes, lagos bajo la tierra donde se puede nadar.
+
+Hace calor todo el año, entre 26 y 32 °C, y hay poca sombra. Lo mejor es visitar las ruinas temprano y después bañarse en la playa o en un cenote.
+
+DATEI: tulum-tiempo.mp3
+
+Si hace sol, visitamos las ruinas temprano y después vamos a la playa.
+Con 32 grados es mejor nadar en un cenote: el agua es fresca.
+Cuando está despejado, las fotos del templo sobre el mar son preciosas.
+Si llueve, vamos a un cenote: allí la lluvia no importa.
+Si hace mucho viento, el mar tiene olas y es mejor no nadar.
+Cuando hay tormenta, volvemos al hotel.
+
+==================================================
+5. Chichén Itzá
+--------------------------------------------------
+DATEI: chichen-itza.mp3
+
+Chichén Itzá.
+
+Chichén Itzá es la ciudad maya más famosa de México. Desde 2007 es una de las «siete nuevas maravillas del mundo». Está en el centro de la península de Yucatán, a unos 200 kilómetros al oeste de Cancún: en coche o en autobús turístico se tarda entre dos horas y media y tres horas.
+
+El monumento más importante es la Pirámide de Kukulkán, también llamada El Castillo. Tiene 365 escalones, uno por cada día del año. En marzo y en septiembre, la sombra en la escalera parece una serpiente que baja de la pirámide. También hay un juego de pelota muy grande.
+
+El paisaje es plano, con selva baja y sin ríos. Pero hay cenotes: lagos bajo la tierra con agua fresca. Hace mucho calor, hasta 35 °C, y hay muchos turistas. Por eso es mejor llegar muy temprano y después nadar en un cenote.
+
+DATEI: chichen-itza-tiempo.mp3
+
+Si hace sol, llegamos a las 8 de la mañana, antes del calor.
+Con 35 grados, después de la visita nadamos en un cenote.
+Cuando está despejado, la pirámide se ve muy bien en las fotos.
+Si llueve un poco, hay menos turistas.
+Si hay tormenta, esperamos en el autobús o en un restaurante.
+Si está nublado, no hace tanto calor y podemos caminar más.
+
+==================================================
+6. Mérida
+--------------------------------------------------
+DATEI: merida.mp3
+
+Mérida.
+
+Mérida es la capital del estado de Yucatán. Está en el norte de la península de Yucatán, a unos 120 kilómetros de Chichén Itzá y a unos 300 kilómetros de Cancún. Es una ciudad colonial con casi un millón de habitantes y la llaman «la ciudad blanca».
+
+En el centro está la Plaza Grande con la catedral, una de las más antiguas de América. En el Paseo de Montejo hay casas elegantes y árboles grandes. En Mérida se puede probar la comida yucateca, por ejemplo la cochinita pibil. Los domingos hay música y baile en la calle. Desde Mérida se pueden visitar cenotes, ruinas mayas y la playa de Progreso, a unos 35 kilómetros.
+
+Mérida es una de las ciudades más calurosas de México: en mayo a veces hace 40 °C. De junio a octubre llueve mucho por la tarde.
+
+DATEI: merida-tiempo.mp3
+
+El domingo, si hace buen tiempo, vemos el baile en la Plaza Grande.
+Por la mañana no hace tanto calor: paseamos por el Paseo de Montejo.
+Con 40 grados es mejor nadar en un cenote o ir a la playa de Progreso.
+Cuando llueve por la tarde, entramos en la catedral o en un museo.
+Si hace mucho calor a mediodía, descansamos en el hotel.
+Si hay tormenta, comemos cochinita pibil en un restaurante.
+
+==================================================
+7. Puebla
+--------------------------------------------------
+DATEI: puebla.mp3
+
+Puebla.
+
+Puebla es una ciudad colonial grande: tiene 1,7 millones de habitantes. Está a unos 130 kilómetros al sureste de la Ciudad de México; en autobús se tarda unas dos horas. La ciudad está en el altiplano, a 2 100 metros, y desde allí se ven dos volcanes: el Popocatépetl y el Iztaccíhuatl.
+
+El centro histórico de Puebla es Patrimonio de la Humanidad. Hay calles con casas de colores y una catedral enorme. Puebla es famosa por la talavera, una cerámica pintada de azul y blanco: en un taller se puede ver cómo la hacen. También es famosa por su comida, sobre todo por el mole poblano, una salsa de chocolate y chiles. En el mercado El Parián se puede comprar artesanía.
+
+El clima es templado: de día hace entre 12 y 25 °C, y por la noche hace fresco. De junio a septiembre llueve muchas tardes.
+
+DATEI: puebla-tiempo.mp3
+
+Si hace sol, paseamos por las calles de colores y sacamos fotos.
+Con 22 grados y el cielo despejado, vemos los volcanes desde la ciudad.
+Cuando hace buen tiempo, comemos en una terraza del centro.
+Si llueve, visitamos un taller de talavera.
+Por la noche hace fresco, por eso llevamos una chaqueta.
+Si está nublado, no se ven los volcanes, pero podemos ir al mercado El Parián.
+
+==================================================
+8. Cholula
+--------------------------------------------------
+DATEI: cholula.mp3
+
+Cholula.
+
+Cholula es una ciudad pequeña a solo 10 kilómetros de Puebla; en autobús o en combi se tarda unos 20 minutos. Allí está la Gran Pirámide de Cholula: es la pirámide más grande del mundo por su volumen, pero no lo parece. Está cubierta de tierra y plantas y parece una colina. Dentro hay túneles de unos 8 kilómetros.
+
+Encima de la pirámide está la Iglesia de los Remedios, una iglesia amarilla. Desde arriba hay una vista fantástica de la ciudad y del volcán Popocatépetl. Al lado de la pirámide hay ruinas y un museo pequeño. Cholula tiene muchas iglesias y un centro tranquilo con cafés y restaurantes.
+
+El clima es templado: de día hace entre 20 y 26 °C y hace sol muchos días. Arriba en la pirámide hace viento. Por la tarde, sobre todo en verano, a veces hay nubes y lluvia.
+
+DATEI: cholula-tiempo.mp3
+
+Si está despejado, subimos a la iglesia y vemos el Popocatépetl.
+Por la mañana hace sol y no hace mucho calor: es el mejor momento para subir.
+Con 25 grados tomamos algo en un café del centro.
+Si hay nubes, no se ve el volcán.
+Cuando llueve, visitamos el museo.
+Arriba hace viento, por eso llevamos una chaqueta.
+
+==================================================
+9. Popocatépetl
+--------------------------------------------------
+DATEI: popocatepetl.mp3
+
+Popocatépetl.
+
+El Popocatépetl, «el Popo», es un volcán activo en el centro de México, entre la Ciudad de México y Puebla. Con unos 5 400 metros es la segunda montaña más alta del país. Su nombre viene de la lengua náhuatl y significa «montaña que humea». A su lado está otro volcán, el Iztaccíhuatl, «la mujer dormida», porque parece una mujer acostada.
+
+El Popo está activo: a menudo sale humo y a veces ceniza. Por eso está prohibido subir hasta arriba. Pero se puede ver muy bien desde Puebla, desde Cholula y, en días despejados, también desde la Ciudad de México. Cuando el volcán está tranquilo, se puede ir al Paso de Cortés, entre los dos volcanes, a 3 600 metros, para caminar y sacar fotos.
+
+Arriba hace mucho frío y en invierno a menudo hay nieve. En el Paso de Cortés hace fresco o frío, entre 0 y 15 °C. El mejor momento para ver el volcán es por la mañana, en la época seca, de noviembre a abril.
+
+DATEI: popocatepetl-tiempo.mp3
+
+Si está despejado, vemos el humo del volcán desde Cholula.
+Por la mañana el cielo está claro: es el mejor momento para sacar fotos.
+Si hace buen tiempo, caminamos en el Paso de Cortés.
+En el Paso de Cortés hace frío, por eso necesitamos chaqueta y gorro.
+Si hay nubes, no se ve el volcán.
+Cuando nieva, no podemos caminar mucho.
+
+==================================================
+10. Acapulco
+--------------------------------------------------
+DATEI: acapulco.mp3
+
+Acapulco.
+
+Acapulco es una ciudad de playa muy conocida en la costa del océano Pacífico. Está en el sur de México, en el estado de Guerrero, a unos 380 kilómetros de la Ciudad de México: en autobús o en coche se tarda entre cuatro y cinco horas. En los años 50 y 60 era el destino favorito de muchas estrellas de Hollywood.
+
+La ciudad está alrededor de una bahía grande, con playas, acantilados y montañas verdes detrás. Lo más famoso son los clavadistas de La Quebrada: saltan al mar desde un acantilado de 35 metros. Además, se puede nadar, tomar el sol, pasear en barco por la bahía y ver la puesta del sol.
+
+Hace calor todo el año: entre 28 y 33 °C. De junio a octubre llueve mucho y puede haber huracanes: en 2023 el huracán Otis destruyó muchos hoteles y casas.
+
+DATEI: acapulco-tiempo.mp3
+
+Si hace sol, tomamos el sol en la playa.
+Con 30 grados y el mar tranquilo, paseamos en barco por la bahía.
+Por la tarde, cuando está despejado, vemos la puesta del sol.
+Si hay tormenta, es peligroso nadar en el mar.
+Cuando llueve mucho, vamos a un restaurante o a un centro comercial.
+Si hay un huracán, nos quedamos en el hotel.
+
+==================================================
+11. Taxco
+--------------------------------------------------
+DATEI: taxco.mp3
+
+Taxco.
+
+Taxco es un pueblo colonial en las montañas del estado de Guerrero. Está entre la Ciudad de México (unos 170 kilómetros, tres horas en autobús) y Acapulco. Se llama «la ciudad de la plata», porque antes aquí había muchas minas de plata. Hoy hay cientos de tiendas donde venden joyas de plata.
+
+Las casas son blancas con techos rojos y las calles son estrechas y empinadas. Muchos taxis son viejos «vochos» blancos, porque son pequeños y suben bien las calles. En el centro está la iglesia de Santa Prisca, rosa y muy decorada. Con el teleférico se puede subir y ver todo el pueblo desde arriba.
+
+Taxco está a 1 800 metros, por eso hace más fresco que en la costa: entre 15 y 27 °C. De junio a septiembre llueve muchas tardes.
+
+DATEI: taxco-tiempo.mp3
+
+Si hace buen tiempo, subimos en el teleférico y vemos el pueblo.
+Con 24 grados es agradable pasear por las calles.
+Si está despejado, sacamos fotos de Santa Prisca.
+Si llueve, las calles empinadas están resbaladizas: ¡cuidado!
+Cuando está nublado, vamos de compras al mercado de plata.
+Por la noche hace fresco, por eso necesitamos una chaqueta.
+
+==================================================
+12. Oaxaca
+--------------------------------------------------
+DATEI: oaxaca.mp3
+
+Oaxaca.
+
+Oaxaca es una ciudad colonial muy bonita en el sur de México; el estado también se llama Oaxaca. Está en un valle entre montañas, a 1 550 metros, y a unos 460 kilómetros de la Ciudad de México: en autobús se tarda entre seis y siete horas, en avión una hora. En Oaxaca viven muchos pueblos indígenas, por ejemplo los zapotecos. Por eso hay muchas tradiciones, fiestas y artesanía.
+
+En el centro hay mercados con comida típica: mole negro, tlayudas y chocolate caliente. Cerca de la ciudad hay dos excursiones muy bonitas: Monte Albán, unas ruinas zapotecas encima de una montaña (a 10 km), y Hierve el Agua, con cascadas de piedra y piscinas naturales (a unos 70 km). En Monte Albán no hay sombra, por eso es mejor ir por la mañana.
+
+Hace sol casi todos los días: de día hace entre 25 y 30 °C, pero por la noche hace fresco. De junio a septiembre llueve muchas tardes.
+
+DATEI: oaxaca-tiempo.mp3
+
+Si hace sol, visitamos Monte Albán por la mañana.
+Con 28 grados nos bañamos en las piscinas de Hierve el Agua.
+Cuando hace buen tiempo, paseamos por el centro.
+Si llueve por la tarde, vamos al mercado o a una clase de cocina.
+Por la noche hace fresco, por eso llevamos una chaqueta.
+Si hay tormenta, no vamos a Hierve el Agua.
+
+==================================================
+13. Puerto Escondido
+--------------------------------------------------
+DATEI: puerto-escondido.mp3
+
+Puerto Escondido.
+
+Puerto Escondido es un pueblo de playa en la costa del océano Pacífico, en el estado de Oaxaca. Desde la ciudad de Oaxaca el viaje es largo: en autobús se tarda muchas horas, porque la carretera pasa por la sierra y tiene muchas curvas. En avión solo se tarda unos 40 minutos, pero es más caro.
+
+Puerto Escondido es famoso en todo el mundo por el surf. En la playa Zicatela hay olas enormes: solo los surfistas expertos pueden entrar al agua. Para nadar o aprender a hacer surf hay playas más pequeñas y tranquilas. En otoño se pueden liberar tortuguitas en la playa, y desde un barco a veces se ven delfines. En la laguna de Manialtepec el agua brilla de noche.
+
+Hace calor todo el año, entre 28 y 33 °C, y hay mucha humedad. De junio a octubre llueve más.
+
+DATEI: puerto-escondido-tiempo.mp3
+
+Si hace sol y el mar está tranquilo, nadamos en una playa pequeña.
+Con 30 grados aprendemos a hacer surf por la mañana.
+Por la tarde, si está despejado, vemos la puesta del sol en la playa.
+Si las olas son muy grandes, no nadamos y miramos a los surfistas.
+Cuando hay tormenta, no salimos en barco.
+Si llueve, descansamos en una cafetería.
+
+==================================================
+14. Barrancas del Cobre
+--------------------------------------------------
+DATEI: barrancas.mp3
+
+Barrancas del Cobre.
+
+Las Barrancas del Cobre son un grupo de cañones enormes en la Sierra Tarahumara, en el noroeste de México, en el estado de Chihuahua. Juntas son más grandes que el Gran Cañón de Arizona. Aquí viven los rarámuris o tarahumaras, un pueblo indígena famoso porque corre distancias muy largas.
+
+La mejor forma de conocer la región es el tren El Chepe. Va de la ciudad de Chihuahua a Los Mochis, cerca del Pacífico: son unos 650 kilómetros con 86 túneles y 37 puentes. En la región se puede hacer senderismo, montar a caballo o ir en bicicleta. En el Parque de Aventura hay un teleférico y una de las tirolesas más largas del mundo.
+
+El paisaje y el clima cambian mucho: arriba, a 2 400 metros, hay bosques de pinos y hace fresco; en invierno hace frío y a veces nieva. Abajo, en el fondo del cañón, hace calor, hasta 35 °C.
+
+DATEI: barrancas-tiempo.mp3
+
+Si hace sol, hacemos senderismo o bajamos en tirolesa.
+Con 20 grados es perfecto para montar a caballo.
+Si está despejado, la vista desde el mirador es fantástica.
+Si hace frío arriba, necesitamos una chaqueta.
+Cuando nieva, viajamos en tren y miramos el paisaje por la ventana.
+Si hay tormenta, no se puede hacer la tirolesa.
+
+==================================================
+15. Cañón del Sumidero
+--------------------------------------------------
+DATEI: sumidero.mp3
+
+Cañón del Sumidero.
+
+El Cañón del Sumidero está en Chiapas, el estado más al sur de México, cerca de la frontera con Guatemala y muy cerca de la ciudad de Tuxtla Gutiérrez. Es un parque nacional con un cañón muy profundo: sus paredes de roca tienen hasta 1 000 metros de altura. Abajo pasa el río Grijalva.
+
+La actividad más popular es un paseo en lancha de unas dos horas por el río. Desde la lancha se ven cocodrilos, monos y muchos pájaros, y también la cascada «Árbol de Navidad». Desde los miradores de arriba hay una vista fantástica. Cerca está San Cristóbal de las Casas, una ciudad colonial en la montaña, con mercados y casas de colores, donde hace más fresco.
+
+El paisaje es muy diferente al del norte: aquí hay selva verde. En el cañón hace calor todo el año, entre 25 y 32 °C, y hay mucha humedad. De mayo a octubre llueve mucho.
+
+DATEI: sumidero-tiempo.mp3
+
+Si hace sol, hacemos el paseo en lancha por la mañana.
+Con 30 grados llevamos gorra y crema solar.
+Si está despejado, vamos a los miradores.
+Si llueve, la cascada tiene más agua.
+Si hay nubes, desde los miradores no se ve mucho.
+En San Cristóbal por la noche hace frío, por eso necesitamos una chaqueta.
